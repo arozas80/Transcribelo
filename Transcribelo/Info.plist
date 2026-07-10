@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon.icns</string>
+    <key>CFBundleName</key>
+    <string>Transcribelo</string>
+    <key>CFBundleDisplayName</key>
+    <string>Transcríbelo</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.alvarorozas.Transcribelo</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleExecutable</key>
+    <string>Transcribelo</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Transcríbelo usa tu micrófono para transcribir voz a texto y escribirlo en la aplicación activa. Todo el procesamiento ocurre en tu Mac.</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>© 2026 Transcríbelo</string>
+</dict>
+</plist>

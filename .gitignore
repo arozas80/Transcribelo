@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Build outputs
+build/
+*.app
+*.o
+*.a
+*.dylib
+
+# Generated / vendored whisper artifacts (reproduced by scripts/build_whisper.sh)
+Transcribelo/vendor/whisper/lib/
+Transcribelo/vendor/whisper/include/
+Transcribelo/Resources/ggml-metal.metal
+
+# Whisper.cpp source — cloned separately by the user (see README § One-time setup).
+whisper.cpp/
+
+# Downloaded models (live in ~/Library/Application Support/Transcribelo/models, but
+# ignore any stray copies in the repo)
+*.bin
+*.partial
+
+# Swift / Xcode
+.swiftpm/
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+
+# Temporary files
+*.tmp
+*.log
+*.p12
+*.key
+*.crt

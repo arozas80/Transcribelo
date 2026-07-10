@@ -1,0 +1,6 @@
+#ifndef TRANSCRIBELO_BRIDGING_HEADER_H
+#define TRANSCRIBELO_BRIDGING_HEADER_H
+
+#include "whisper.h"
+
+#endif
